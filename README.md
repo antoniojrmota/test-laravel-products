@@ -1,12 +1,8 @@
-# Teste Técnico - Gerenciamento de Produtos (Laravel + Docker)
+# Teste Técnico - Gerenciamento de Produtos 
 
 ## Descrição
-Aplicação web para CRUD de produtos, com API RESTful protegida, upload de imagens, filtros, arquitetura SOLID, testes automatizados e documentação Swagger. Backend em Laravel, frontend sugerido em TypeScript.
-
-## Requisitos
-
-## Frontend
-O frontend está em `/frontend` e utiliza Vue 3 + TypeScript + Vite + Bootstrap.
+Aplicação web: CRUD de produtos, com API RESTful protegida, upload de imagens, filtros, arquitetura SOLID, testes automatizados e documentação Swagger.
+Backend em Laravel, frontend Vue + TypeScript e Bootstrap.
 
 ### Como rodar o frontend
 ```bash
@@ -23,11 +19,24 @@ O app estará disponível em `http://localhost:5174` (ou porta informada pelo Vi
 - O token de autenticação é salvo no `localStorage` e enviado automaticamente nas requisições protegidas.
 
 ### Stack utilizada
+
+#### Frontend
 - Vue 3 + TypeScript + Vite
 - Bootstrap 5
 - Axios
 - Pinia (state management)
 - Vue Router
+
+#### Backend
+- Laravel 10+ (Sail)
+- PHP 8.1+
+- MySQL 8+
+- Docker/Docker Compose
+- Sanctum (autenticação API)
+- L5-Swagger (documentação)
+- PHPUnit (testes)
+- SOLID (Service, Repository, Policy)
+  
 ## Como executar
 ```bash
 git clone <seu-repo>
@@ -130,9 +139,6 @@ curl -X POST \
 ## Filtros
 - Exemplo: `/api/products?price_min=100&price_max=500&stock_min=10&stock_max=50`
 
-## Prints/GIFs
-- Recomenda-se incluir prints das telas web e exemplos de requisição (Swagger/Postman)
-
 ## Documentação da API
 - Acesse `/api/documentation` para Swagger
 
@@ -142,30 +148,5 @@ curl -X POST \
 
 ## Extras
 - Permissões avançadas via Policy
-- Busca por nome, ordenação, paginação customizada (opcional)
-- Upload de imagem removível/editável (opcional)
-
----
-
-> Dúvidas ou sugestões? Consulte o código ou entre em contato!
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- Busca por nome, ordenação, paginação customizada
+- Upload de imagem removível/editável
